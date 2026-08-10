@@ -1,0 +1,36 @@
+<svg width="100%" viewBox="0 0 1200 360" xmlns="http://www.w3.org/2000/svg">
+  <title>Morser</title>
+
+  <rect width="1200" height="360" rx="32" fill="#1a1a2e"/>
+
+  <image
+    href="./favicon.svg"
+    x="70"
+    y="70"
+    width="220"
+    height="220"
+  />
+
+  <text
+    x="350"
+    y="175"
+    fill="#f4c95d"
+    font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+    font-size="76"
+    font-weight="700"
+  >
+    Morser
+  </text>
+
+  <text
+    x="355"
+    y="230"
+    fill="#ffffff"
+    opacity="0.75"
+    font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+    font-size="28"
+  >
+    teachablemachine.withgoogle.com: Morse Code Translator
+  </text>
+</svg>
+
