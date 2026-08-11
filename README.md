@@ -17,12 +17,12 @@ Morser translates claps into Morse code and then into text. It uses a Teachable 
 
 Claps are classified by the model into four symbols:
 
-| Symbol | Meaning |
-| --- | --- |
-| Dot | Short clap, adds a dot to the current letter |
-| Dash | Long clap, adds a dash to the current letter |
-| Space | Ends the current letter |
-| Slash | Ends the current letter and adds a word space |
+| Symbol | Meaning                                       |
+| ------ | --------------------------------------------- |
+| Dot    | Short clap, adds a dot to the current letter  |
+| Dash   | Long clap, adds a dash to the current letter  |
+| Space  | Ends the current letter                       |
+| Slash  | Ends the current letter and adds a word space |
 
 Recognized Morse sequences are mapped to letters A to Z and digits 0 to 9.
 
@@ -40,31 +40,35 @@ Allow microphone access when prompted.
 
 ## Controls
 
-| Button | Action |
-| --- | --- |
+| Button          | Action                                       |
+| --------------- | -------------------------------------------- |
 | Start Listening | Loads the model and starts classifying claps |
-| Finish | Ends the current letter and stops listening |
-| Clear | Clears the message |
+| Finish          | Ends the current letter and stops listening  |
+| Clear           | Clears the message                           |
 
 ## Settings
 
 All settings can be adjusted live with the sliders.
 
-| Setting | Default | Description |
-| --- | --- | --- |
-| Confirm delay | 100 ms | How long a class must stay on top before it registers |
-| Cooldown | 250 ms | Minimum time between two registered events |
-| Confidence threshold | 0.75 | Minimum model confidence for an event |
+| Setting              | Default | Description                                           |
+| -------------------- | ------- | ----------------------------------------------------- |
+| Confirm delay        | 100 ms  | How long a class must stay on top before it registers |
+| Cooldown             | 250 ms  | Minimum time between two registered events            |
+| Confidence threshold | 0.75    | Minimum model confidence for an event                 |
 
 ## Files
 
-| Path | Purpose |
-| --- | --- |
-| `index.html` | Page structure |
-| `style.css` | Styling |
-| `script.js` | App logic |
-| `model/` | Trained Teachable Machine model |
-| `favicon.svg` | Logo and favicon |
+| Path          | Purpose                         |
+| ------------- | ------------------------------- |
+| `index.html`  | Page structure                  |
+| `style.css`   | Styling                         |
+| `script.js`   | App logic                       |
+| `model/`      | Trained Teachable Machine model |
+| `favicon.svg` | Logo and favicon                |
+
+## License
+
+BlueOak-1.0.0
 
 ## Repositories
 
