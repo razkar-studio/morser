@@ -1,8 +1,8 @@
 <svg viewBox="0 0 680 680" xmlns="http://www.w3.org/2000/svg">
-  <title>Morser favicon</title>
-  <desc>A simple square icon showing a Morse code dot and dash</desc>
+    <title>Morser favicon</title>
+    <desc>A simple square icon showing a Morse code dot and dash</desc>
 
-  <rect x="40" y="40" width="600" height="600" rx="90" fill="#1a1a2e"/>
-  <circle cx="210" cy="340" r="60" fill="#f4c95d"/>
-  <rect x="340" y="290" width="220" height="100" rx="50" fill="#f4c95d"/>
+    <rect x="40" y="40" width="600" height="600" rx="90" fill="#1a1a2e" />
+    <circle cx="210" cy="340" r="60" fill="#f4c95d" />
+    <rect x="340" y="290" width="220" height="100" rx="50" fill="#f4c95d" />
 </svg>
